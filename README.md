@@ -9,11 +9,11 @@
 
 ### /Consulting/ Engineer - Platform Factory
 
-27.05.2026 - current
+27.05.2026 - 22.11.2026
 
-**Tech used:** Claude, Lang\*, TypeScript, Python, Kubernetes, Terraform, Azure
+**Tech used:** Claude, Langchain, TypeScript, Python, Kubernetes, Terraform, Azure
 
-Building an agent harness for companies that want to put AI to work on their operations /marketing, tenant onboarding, chief of staff, etc./. It drops into an existing setup and covers what it takes to run agents in production: scaling with demand, guardrails and air-gapping, secrets kept secret and a helpful trace of what the system and the AI did, to understand why.
+Built an agent harness for automating operations /marketing, tenant onboarding, chief of staff, etc./. It was designed to drop into an existing setup and to cover what it takes to run agents in production: scaling with demand, guardrails and air-gapping, secrets kept secret, and a helpful trace of what the system and the AI did, to understand why. The most technically notable modules were a communication tool, needed for the harness and the host system to talk to each other in the air-gapped setup, and a secret vault with a declarative, reusable config.
 
 ### Software engineer - [Grid Dynamics](https://www.griddynamics.com/)
 
